@@ -236,28 +236,60 @@
 
             .page {
                 padding: 70px 0;
+
+                background-position: center top;
+                background-size: cover;
+            }
+
+            .container {
+                padding: 0 18px;
             }
 
             .description {
                 font-size: 18px;
+                line-height: 1.6;
             }
 
             .book-card {
                 flex-direction: column;
-                align-items: flex-start;
+                align-items: stretch;
+
+                padding: 22px;
+                gap: 24px;
             }
 
             .book-left {
-                flex-direction: column;
+                flex-direction: row;
                 align-items: flex-start;
+                gap: 18px;
+            }
+
+            .book-cover {
+                width: 82px;
+                height: 118px;
+
+                border-radius: 14px;
+            }
+
+            .book-info {
+                flex: 1;
             }
 
             .book-title {
-                font-size: 24px;
+                font-size: 22px;
+                line-height: 1.2;
+            }
+
+            .book-description {
+                font-size: 15px;
+                line-height: 1.6;
             }
 
             .book-button {
                 width: 100%;
+                padding: 16px 20px;
+
+                border-radius: 18px;
             }
 
         }
